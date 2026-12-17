@@ -169,6 +169,8 @@ export type BundleBase = {
   tradingAlgorithm: TradingAlgorithm;
   totalDstAmount?: string;
   useRefill?: boolean;
+  intentOnChainSubmission?: boolean;
+  walletBroadcast?: boolean;
 
   approvalMode?: ApprovalMode; // Defaults to "approve" if not provided
   approveAmountFlag?: ApproveAmount; // Defaults to "none" if not provided
@@ -378,6 +380,7 @@ export type Intent = {
   expirationTimestamp: number;
   intentTimestamp: number;
   srcAllowedSender: string[];
+  executionMetadata?: string; // Hex; carries the bundle's matchKey
   allowedCancelBeneficiary: string;
   inputToken: InputToken[];
   giveToken?: GiveToken[];
@@ -524,6 +527,9 @@ export type Bundle = {
   status?: BundleStatus;
   partnerCancelAuthority?: Array<string>;
   useRefill?: boolean;
+  intentOnChainSubmission?: boolean;
+  walletBroadcast?: boolean;
+  matchKey?: string;
 
   // Included when submitting via /submit endpoint
   enableAccountAbstraction?: boolean;

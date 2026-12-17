@@ -49,7 +49,7 @@ contract IntentSubmitterTest is Test {
     /* ========== helpers ========== */
 
     /// @dev Mirrors the live-run struct shape from
-    ///      onchain-submit-arb-usdc-to-base-usdc.ts (Arbitrum USDC -> Base USDC).
+    ///      on-chain-submission/evm.ts (Arbitrum USDC -> Base USDC).
     function _validIntent() internal view returns (IIntent.Intent memory intent) {
         IIntent.AllowedAddress[] memory receivers = new IIntent.AllowedAddress[](1);
         uint32[] memory dstChains = new uint32[](1);
