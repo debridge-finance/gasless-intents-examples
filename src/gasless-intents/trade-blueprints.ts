@@ -10,7 +10,7 @@ export function getPolyUsdcToBscUsdcTrade(signer: string): Trade {
     srcChainTokenInMinAmount: "1000000",
     srcChainTokenInMaxAmount: "1000000",
 
-    // Destination (BSC)
+    // Destination (BNB Chain)
     dstChainId: CHAIN_IDS.BNB,
     dstChainTokenOut: USDC.BNB,
     dstChainTokenOutAmount: "auto",
@@ -57,9 +57,9 @@ export function getSolUsdcToBscUsdcTrade(signer: string, recipient: string): Tra
     srcChainTokenInMinAmount: "10000000",   // 1$ USDC
     srcChainTokenInMaxAmount: "10000000",   // 1$ USDC
 
-    // Destination (POL)
+    // Destination (BNB Chain)
     dstChainId: CHAIN_IDS.BNB,
-    dstChainTokenOut: USDC.BNB, // USDC on BSC, 6 decimals
+    dstChainTokenOut: USDC.BNB, // USDC on BNB Chain, 18 decimals
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: recipient,
 
@@ -84,7 +84,7 @@ export function getSolUsdcToPolyUsdcTrade(signer: string, recipient: string): Tr
 
     // Destination (POL)
     dstChainId: CHAIN_IDS.Polygon,
-    dstChainTokenOut: USDC.Polygon, // USDC on BSC, 6 decimals
+    dstChainTokenOut: USDC.Polygon, // USDC on Polygon, 6 decimals
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: recipient,
 
@@ -109,7 +109,7 @@ export function getSolUsdcToPolyUsdcTradeV1_1(signer: string, recipient: string)
 
     // Destination (POL)
     dstChainId: CHAIN_IDS.Polygon,
-    dstChainTokenOut: USDC.Polygon, // USDC on BSC, 6 decimals
+    dstChainTokenOut: USDC.Polygon, // USDC on Polygon, 6 decimals
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: recipient,
 
@@ -134,7 +134,7 @@ export function getSolUsdcToPolUsdcTrade(signer: string, recipient: string): Tra
 
     // Destination (POL)
     dstChainId: CHAIN_IDS.Polygon,
-    dstChainTokenOut: USDC.Polygon, // USDC on BSC, 6 decimals
+    dstChainTokenOut: USDC.Polygon, // USDC on Polygon, 6 decimals
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: recipient,
 
@@ -157,7 +157,7 @@ export function getWrapSolToBscUsdcTrade(signer: string, dstEvmChain: string): T
     srcChainTokenInMinAmount: "21000000",
     srcChainTokenInMaxAmount: "21000000",
 
-    // Destination (BSC)
+    // Destination (BNB Chain)
     dstChainId: CHAIN_IDS.BNB,
     dstChainTokenOut: USDC.BNB,
     dstChainTokenOutAmount: "auto",
@@ -207,7 +207,7 @@ export function getPolyUsdcToBscWbnbTrade(signer: string): Trade {
     srcChainTokenInMinAmount: "2000000",
     srcChainTokenInMaxAmount: "3000000",
     dstChainId: CHAIN_IDS.BNB,
-    dstChainTokenOut: WBNB.BNB, // WBNB on BSC
+    dstChainTokenOut: WBNB.BNB, // WBNB on BNB Chain
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: signer,
     srcChainAuthorityAddress: signer,
@@ -283,9 +283,9 @@ export function getBscNativeToPolNativeTrade(signer: string): Trade {
     srcChainTokenInMinAmount: "1000000000000000",   // 1$ USDC
     srcChainTokenInMaxAmount: "1000000000000000",   // 1$ USDC
 
-    // Destination (BSC)
+    // Destination (Optimism)
     dstChainId: CHAIN_IDS.Optimism,
-    dstChainTokenOut: EVM_NATIVE_TOKEN, // EVM_NATIVE_TOKEN, // USDC on BSC, 6 decimals
+    dstChainTokenOut: EVM_NATIVE_TOKEN, // Native ETH on Optimism
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: signer,
 
@@ -428,14 +428,14 @@ export function getPolyMaticToBscUsdc(signer: string): Trade {
 
 export function getPolyUsdcToBscUsdt(signer: string): Trade {
   return {
-    // USDC (Polygon) -> USDT (BSC)
+    // USDC (Polygon) -> USDT (BNB Chain)
     srcChainId: CHAIN_IDS.Polygon,
     srcChainTokenIn: USDC.Polygon, // USDC on Polygon
     srcChainTokenInAmount: "11000000", // 11 USDC
     srcChainTokenInMinAmount: "9000000",
     srcChainTokenInMaxAmount: "10000000",
     dstChainId: CHAIN_IDS.BNB,
-    dstChainTokenOut: USDT.BNB, // USDT on BSC
+    dstChainTokenOut: USDT.BNB, // USDT on BNB Chain
     dstChainTokenOutAmount: "auto",
     dstChainTokenOutRecipient: signer,
     srcChainAuthorityAddress: signer,
@@ -446,7 +446,7 @@ export function getPolyUsdcToBscUsdt(signer: string): Trade {
 
 export function getPolyMaticToBscUsdt(signer: string): Trade {
   return {
-    // MATIC (Polygon) -> USDT (BSC)
+    // MATIC (Polygon) -> USDT (BNB Chain)
     srcChainId: CHAIN_IDS.Polygon,
     srcChainTokenIn: EVM_NATIVE_TOKEN, // native MATIC
     srcChainTokenInAmount: "11000000000000000000", // 11 MATIC
@@ -464,7 +464,7 @@ export function getPolyMaticToBscUsdt(signer: string): Trade {
 
 export function getPolyUsdtToBscUsdt(signer: string): Trade {
   return {
-    // USDT (Polygon) -> USDT (BSC)
+    // USDT (Polygon) -> USDT (BNB Chain)
     srcChainId: CHAIN_IDS.Polygon,
     srcChainTokenIn: USDT.Polygon, // USDT on Polygon
     srcChainTokenInAmount: "10000000", // 10 USDT

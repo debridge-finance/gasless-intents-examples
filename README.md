@@ -92,7 +92,7 @@ example; `multi-poly-to-bsc.ts` demonstrates multi-trade bundles.
 ### Bundle Submission
 
 End-to-end workflow: create a bundle of trades, collect EIP-712 signatures for each intent via `processIntentBundle()`, and
-submit. `trades/basic-flow/submit/submit-bundle.ts` shows a 3-trade Polygon/BSC bundle with account abstraction enabled.
+submit. `trades/basic-flow/submit/submit-bundle.ts` shows a 3-trade Polygon/BNB Chain bundle with account abstraction enabled.
 `aa-disabled-evm.ts` shows the same flow with `enableAccountAbstraction: false`, requiring the signer to pay gas directly.
 
 `trades/permit/strict-permit2-bnb.ts` swaps 2 USDT for USDC entirely on BNB Chain with `approvalMode: "strictPermit2"`.

@@ -21,9 +21,9 @@ async function main() {
         srcChainTokenInMinAmount: "2000000",   // 2$ USDC
         srcChainTokenInMaxAmount: "2000000",   // 20$ USDC
 
-        // Destination (BSC)
+        // Destination (BNB Chain)
         dstChainId: 56,
-        dstChainTokenOut: USDC.BNB, // USDC on BSC/BNB, 6 decimals
+        dstChainTokenOut: USDC.BNB, // USDC on BNB Chain, 18 decimals
         dstChainTokenOutAmount: "auto",
         dstChainTokenOutRecipient: "0x2d5696F81f467460A247d72950527Da0737A49C2",
 

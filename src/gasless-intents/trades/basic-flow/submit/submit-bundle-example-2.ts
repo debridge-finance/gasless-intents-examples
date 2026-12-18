@@ -32,7 +32,7 @@ async function main() {
     referralCode: 110000002,
     trades: [
       getPolyUsdcToMatic(account.address), // default USDC on Polygon -> MATIC on Polygon
-      getPolyUsdcToBscUsdcTrade(account.address), // default USDC on Polygon -> USDC on BSC
+      getPolyUsdcToBscUsdcTrade(account.address), // default USDC on Polygon -> USDC on BNB Chain
       getPolyUsdcToBscUsdt(account.address),
       getPolyUsdcToPolyUsdt(account.address)
     ],

@@ -32,6 +32,7 @@ export const SOL_JUP = "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"; // 6 decim
 export const DBR_SOL = "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5";
 
 export const USDC = {
+  Arc: EVM_NATIVE_TOKEN, // Native USDC on Arc uses 18 decimals.
   Ethereum: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
   Polygon: "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
   BNB: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",

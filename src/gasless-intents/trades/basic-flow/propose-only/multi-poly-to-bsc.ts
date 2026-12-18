@@ -16,14 +16,14 @@ async function main() {
     tradingAlgorithm: TradingAlgorithm.MARKET,
     trades: [
       {
-        // USDC (Polygon) -> USDT (BSC)
+        // USDC (Polygon) -> USDT (BNB Chain)
         srcChainId: 137,
         srcChainTokenIn: USDC.Polygon, // USDC on Polygon
         srcChainTokenInAmount: "11000000", // 10 USDC
         srcChainTokenInMinAmount: "9000000",
         srcChainTokenInMaxAmount: "10000000",
         dstChainId: 56,
-        dstChainTokenOut: USDT.BNB, // USDT on BSC
+        dstChainTokenOut: USDT.BNB, // USDT on BNB Chain
         dstChainTokenOutAmount: "auto",
         dstChainTokenOutRecipient: "0x2d5696F81f467460A247d72950527Da0737A49C2",
         srcChainAuthorityAddress: "0x2d5696F81f467460A247d72950527Da0737A49C2",
@@ -32,7 +32,7 @@ async function main() {
         ptp: false
       },
       {
-        // MATIC (Polygon) -> USDT (BSC)
+        // MATIC (Polygon) -> USDT (BNB Chain)
         srcChainId: 137,
         srcChainTokenIn: EVM_NATIVE_TOKEN, // native MATIC
         srcChainTokenInAmount: "11000000000000000000", // 10 MATIC
@@ -48,7 +48,7 @@ async function main() {
         ptp: false
       },
       {
-        // USDT (Polygon) -> USDT (BSC)
+        // USDT (Polygon) -> USDT (BNB Chain)
         srcChainId: 137,
         srcChainTokenIn: USDT.Polygon, // USDT on Polygon
         srcChainTokenInAmount: "10000000", // 10 USDT
