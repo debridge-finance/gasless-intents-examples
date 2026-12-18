@@ -3,51 +3,34 @@ import { defineChain } from "viem";
 import { HYPEREVM } from "./constants";
 
 /**
- * Chain IDs for supported blockchains.
- * 
- * deBridge uses internal chain IDs which may differ from standard ones for some chains. 
- * 
- * ChainIDs can be fetched by calling deBridge API: https://dln.debridge.finance/v1.0/supported-chains-info
- * 
- * Supported Chains docs: https://docs.debridge.com/dln-details/overview/fees-supported-chains
- * 
- * Endpoint docs: https://docs.debridge.com/api-reference/utils/get-v10supported-chains-info
+ * Use deBridge's internal chain ID (`chainId`) in API requests. It can differ
+ * from the network's native chain ID (`originalChainId`).
+ *
+ * @see https://api-gaslessb2b.debridge.finance/v1.1/gasless/bundles/supported-chains-info
  */
 export const CHAIN_IDS = {
+  Ethereum: 1,
+  Optimism: 10,
+  BNB: 56, // BNB Chain
+  Polygon: 137,
+  Tempo: 4217,
+  Robinhood: 4663,
+  Arc: 5042,
+  Base: 8453,
   Arbitrum: 42161,
   Avalanche: 43114,
-  BNB: 56,
-  Ethereum: 1,
-  Polygon: 137,
-  Fantom: 250,
-  Solana: 7565164,
   Linea: 59144,
-  Optimism: 10,
-  Base: 8453,
-  Neon: 100000001,
-  Gnosis: 100000002,
-  // Lightlink: 100000003, // Suspended
-  Metis: 100000004,
-  Bitrock: 100000005,
-  Sonic: 100000014,
-  CrossFi: 100000006,
-  Cronos: 100000010,
-  Abstract: 100000017,
-  Berachain: 100000020,
-  Story: 100000013,
+  Solana: 7565164,
+  Cronos: 100000019,
   HyperEVM: 100000022,
-  HyperCore: 200000001,
-  Zircuit: 100000015,
-  Flow: 100000009,
-  Zilliqa: 100000008,
-  BOB: 100000021,
-  Mantle: 100000023,
-  Plume: 100000024,
-  Sophon: 100000025,
   TRON: 100000026,
-  Sei: 100000027,
-  Plasma: 100000028,
-}
+  Injective: 100000029,
+  Monad: 100000030,
+  MegaETH: 100000031,
+
+  // HyperCore is a separate ledger used by the Hyperliquid examples.
+  HyperCore: 200000001,
+};
 
 export const hyperEvm = defineChain({
   id: HYPEREVM.chainId,
