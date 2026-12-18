@@ -25,7 +25,6 @@ export const CHAIN_IDS = {
   HyperEVM: 100000022,
   TRON: 100000026,
   Injective: 100000029,
-  Monad: 100000030,
   MegaETH: 100000031,
 
   // HyperCore is a separate ledger used by the Hyperliquid examples.
